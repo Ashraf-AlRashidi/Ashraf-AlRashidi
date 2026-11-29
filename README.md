@@ -35,6 +35,12 @@
   <a href="https://t.me/elfroun2006">
     <img src="https://img.shields.io/badge/Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white"/>
   </a>
+  <a href="https://ashraf-alrashidi.github.io/">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-0f172a?style=for-the-badge"/>
+  </a>
+  <a href="https://dev.to/ashraf-alrashidi">
+    <img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"/>
+  </a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=Ashraf-AlRashidi&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" />

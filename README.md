@@ -61,14 +61,14 @@ class Ashraf:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🕌 <a href="https://play.google.com/store/apps/details?id=com.ashraf.first_app">شغف · Shaghaf</a></h3>
+      <h3>🕌 <a href="https://play.google.com/store/apps/details?id=com.ashraf.first_app">Shaghaf · شغف</a></h3>
       <p>Islamic app on Google Play: Quran, athkar and prayer times. Flutter + Firebase, built and shipped solo.</p>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
       <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
       <img src="https://img.shields.io/badge/AdMob-4285F4?style=flat-square&logo=googleads&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
-      <h3>💬 <a href="https://play.google.com/store/apps/details?id=com.ashraf.sawasaw">سوا سوا · Sawa Sawa</a></h3>
+      <h3>💬 <a href="https://play.google.com/store/apps/details?id=com.ashraf.sawasaw">Sawa Sawa · سوا سوا</a></h3>
       <p>Second Flutter app, published on Google Play.</p>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
       <img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white"/>

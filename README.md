@@ -142,6 +142,8 @@ Every solution lives in **[competitive-programming](https://github.com/Ashraf-Al
 
 ---
 
+- 🎓 NVIDIA Academy — AI for All: From Basics to GenAI Practice (Dec 2026)
+
 ## 📬 Reach me
 
 <div align="center">
